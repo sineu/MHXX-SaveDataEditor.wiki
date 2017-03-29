@@ -1,6 +1,6 @@
 <h1><strong> MHXX Save Data Editor </strong> </h1> <h3>Currently Version 0.6.</h3><h1>____________________</h1> <h3> Released on: <i>2017/03/28</i></h3>
 
-All Updates can be found here : [http://ukkey3.blog33.fc2.com/blog-entry-722.html](url)
+All Updates can be found here : [http://ukkey3.blog33.fc2.com/blog-entry-722.html](url) or here =)
 
 <h2>Change log And Updates :</h2> 
 
