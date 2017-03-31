@@ -20,7 +20,7 @@ All Updates can be found here : [http://ukkey3.blog33.fc2.com/blog-entry-722.htm
 
 <strong><i>17/03/28</i> | <i>Version 0.6</i>  | Weapons master and updates... | Download :</strong> <a href="https://mega.nz/#F!Je5WjK5T!5T8cLEGu2uVoINEBMjSnSg">MHXX_savedataEditor_0.6</a>
 
-<strong><i>17/03/31</i> | <i>Version 0.7</i>  |  | Download :</strong> <a href="
+<strong><i>17/03/31</i> | <i>Version 0.7</i>  | There are many others such as editing | Download :</strong> <a href="
 https://mega.nz/#F!5XQxjQBA!fnwt4-EnLfcW-gc7c4LofQ
 ">MHXX_savedataEditor_0.7</a>
 
