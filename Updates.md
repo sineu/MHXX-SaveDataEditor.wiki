@@ -1,4 +1,4 @@
-<h1><strong> MHXX Save Data Editor </strong> </h1> <h3>Currently Version 0.7.</h3><h1>____________________</h1> <h3> Released on: <i>2017/03/31</i></h3>
+<h1><strong> MHXX Save Data Editor </strong> </h1> <h3>Currently Version 0.8.</h3><h1>____________________</h1> <h3> Released on: <i>2017/03/31</i></h3>
 
 All Updates can be found here : [http://ukkey3.blog33.fc2.com/blog-entry-722.html](url) or here =)
 
@@ -21,4 +21,6 @@ All Updates can be found here : [http://ukkey3.blog33.fc2.com/blog-entry-722.htm
 <strong><i>17/03/28</i> | <i>Version 0.6</i>  | Weapons master and updates... | Download :</strong> <a href="https://mega.nz/#F!Je5WjK5T!5T8cLEGu2uVoINEBMjSnSg">MHXX_savedataEditor_0.6</a>
 
 <strong><i>17/03/31</i> | <i>Version 0.7</i>  | There are many others such as editing | Download :</strong> <a href="https://mega.nz/#F!5XQxjQBA!fnwt4-EnLfcW-gc7c4LofQ">MHXX_savedataEditor_0.7</a>
+
+<strong><i>17/04/08</i> | <i>Version 0.8</i>  | Number of subjugated | Download :</strong> <a href="https://mega.nz/#F!YfRmSAoB!S66rTVRgJaS-RGPYfTQ_bw">MHXX_savedataEditor_0.8</a>
 
